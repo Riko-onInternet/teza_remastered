@@ -91,7 +91,7 @@ export function Header() {
             </ul>
           </Glass>
 
-          <div className="flex items-center justify-end gap-4">
+          <div className="flex items-center justify-end gap-4 xl:gap-0">
             {/* Social */}
             <Glass
               className="h-20 rounded-full !hidden sm:!flex items-center justify-center !text-white"
@@ -146,7 +146,7 @@ export function Header() {
             </button>
 
             {/* Navigazione */}
-            <nav className="mt-4">
+            <nav className="my-4">
               <ul className="flex flex-col items-center w-full gap-4">
                 {navigation.map((item) => (
                   <li key={item.name}>
@@ -165,7 +165,7 @@ export function Header() {
             </nav>
 
             {/* Social links */}
-            <div className="mt-8">
+            <div className="mt-4 block sm:hidden">
               <h3 className="text-sm font-semibold mb-4 text-gray-300">
                 Seguici su
               </h3>

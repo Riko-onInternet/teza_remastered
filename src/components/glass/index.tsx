@@ -5,17 +5,19 @@ export function Glass({
   children,
   className,
   classNameContent,
+  classColor,
 }: {
   children: React.ReactNode;
   className?: string;
   classNameContent?: string;
+  classColor?: string;
 }) {
   return (
     <div className={`${className || ""}`}>
       <div className="wrapper">
         <div className="liquidGlass-wrapper dock">
           <div className="liquidGlass-effect"></div>
-          <div className="liquidGlass-tint"></div>
+          <div className={`liquidGlass-tint ${classColor || ""}`}></div>
           <div className="liquidGlass-shine"></div>
           <div className="liquidGlass-text">
             <div className={`dock ${classNameContent || ""}`}>{children}</div>

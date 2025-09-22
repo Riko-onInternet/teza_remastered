@@ -19,8 +19,36 @@
   }
 }
 
+@font-face {
+  font-family: "Anton Regular";
+  src: url("/font/Anton-Regular.woff") format("woff"),
+    url("/font/Anton-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Sora Light";
+  src: url("/font/Sora-Light.woff") format("woff"),
+    url("/font/Sora-Light.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sora Regular";
+  src: url("/font/Sora-Regular.woff") format("woff"),
+    url("/font/Sora-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Sora Light", Arial, Helvetica, sans-serif;
 }
+
+.font-anton {
+  font-family: "Anton Regular", Arial, Helvetica, sans-serif;
+}
+
